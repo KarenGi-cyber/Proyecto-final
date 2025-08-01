@@ -1,0 +1,212 @@
+:root {
+    --primary: #306e3d;
+    --secondary: #99d598;
+    --accent: #e74c3c;
+    --light: #ecf0f1;
+    --dark: #2c3e50;
+    --cosmetic: #000000;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    padding-top: 80px;
+}
+
+.navbar {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://mundialmedios.com/wp-content/uploads/2024/09/Fotos-Mundial-Medios-2-2.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 120px 0;
+    position: relative;
+}
+
+.section-title {
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--secondary);
+}
+
+.card {
+    transition: all 0.4s ease;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.dashboard-card {
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.btn-double {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-outline-instagram {
+    color: #000000;
+    border-color: #000000;
+    transition: all 0.3s;
+}
+
+.btn-outline-instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-primary {
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.9;
+}
+
+.carousel-control-prev { left: 15px; }
+.carousel-control-next { right: 15px; }
+
+.source-badge {
+    font-size: 0.75rem;
+    background: rgba(0,0,0,0.05);
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-top: 15px;
+    display: inline-block;
+    color: #666;
+}
+
+.test-container {
+    background: linear-gradient(135deg, #306e3d, #99d598);
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.form-section {
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.stat-card {
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.stat-number {
+    font-size: 2.8rem;
+    font-weight: bold;
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.progress {
+    height: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: visible;
+}
+
+.progress-bar {
+    border-radius: 12px;
+    position: relative;
+    overflow: visible;
+}
+
+.progress-bar::after {
+    content: attr(aria-valuenow) '%';
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cosmetic-bg {
+    background: linear-gradient(135deg, #f5f5dc, #add7ac);
+}
+
+.entrepreneur-card {
+    border-top: 4px solid var(--secondary);
+}
+
+footer {
+    background: linear-gradient(to right, var(--primary), var(--dark));
+    color: white;
+    padding: 60px 0 25px;
+    clip-path: polygon(0 20px, 100% 0, 100% 100%, 0 100%);
+    margin-top: 60px;
+}

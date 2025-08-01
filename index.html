@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Comunitaria - Emprendimiento en Colombia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <i class="fas fa-lightbulb me-2"></i>Colombia emprende
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#introduccion">Emprendimiento</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dashboard">Datos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#emprendimientos">Cosméticos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#test">Test</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formulario">Formulario</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recursos">Recursos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero / Portada -->
+    <section id="inicio" class="hero text-center text-white">
+        <div class="container position-relative">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-4 fw-bold mb-4">Conquista Colombia con tu emprendimiento</h1>
+                    <p class="lead mb-5">Conecta, aprende y haz crecer tu negocio con nuestra plataforma integral para emprendedores</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#test" class="btn btn-primary btn-lg px-4 py-3">Realizar Test</a>
+                        <a href="#emprendimientos" class="btn btn-light btn-lg px-4 py-3">Ver Emprendimientos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas rápidas -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-number">45%</div>
+                        <p>Emprendimientos liderados por mujeres</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-number">+120K</div>
+                        <p>Nuevos emprendimientos en 2024</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-number">32%</div>
+                        <p>Crecimiento sector tecnológico</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-number">78%</div>
+                        <p>Supervivencia después de 2 años</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introducción -->
+    <section id="introduccion" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Emprendimiento en Colombia</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 entrepreneur-card">
+                        <div class="card-body">
+                            <h3 class="card-title">¿Por qué emprender en Colombia?</h3>
+                            <p class="card-text">Colombia se ha posicionado como uno de los ecosistemas de emprendimiento más dinámicos de América Latina. Con un crecimiento sostenido en los últimos años, el país ofrece:</p>
+                            <ul>
+                                <li>Un mercado interno de más de 50 millones de habitantes</li>
+                                <li>Políticas de apoyo a emprendedores y MIPYMES</li>
+                                <li>Acceso a mercados internacionales a través de tratados de libre comercio</li>
+                                <li>Talento humano calificado y creativo</li>
+                                <li>Diversidad geográfica y cultural que inspira innovación</li>
+                            </ul>
+                            <p>El gobierno ha implementado estrategias como el <strong>Sistema Nacional de Apoyo a las MIPYMES</strong> para fortalecer el tejido empresarial del país.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 entrepreneur-card">
+                        <div class="card-body">
+                            <h3 class="card-title">Innovación como motor económico</h3>
+                            <p class="card-text">La innovación se ha consolidado como una fuerza transformadora en la economía colombiana:</p>
+                            <div class="mb-3">
+                                <h5>Índice Global de Innovación 2024</h5>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <p class="small">Colombia ha mejorado 12 posiciones desde 2020</p>
+                            </div>
+                            <p>Según el <a href="https://www.wipo.int/global_innovation_index/es/" target="_blank">Índice Global de Innovación</a>, Colombia destaca en:</p>
+                            <ul>
+                                <li>Desarrollo de software y servicios digitales</li>
+                                <li>Economía creativa y cultural</li>
+                                <li>Soluciones fintech para inclusión financiera</li>
+                                <li>Agrotecnología y sostenibilidad ambiental</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard de datos -->
+    <section id="dashboard" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Datos Clave del Emprendimiento</h2>
+            <div class="row">
+                <div class="col-md-12 mb-5">
+                    <div class="dashboard-card">
+                        <h4 class="mb-4">Liderazgo Femenino en el Emprendimiento</h4>
+                        <div class="row align-items-center">
+                            <div class="col-md-7">
+                                <canvas id="femaleEntrepreneurshipChart"></canvas>
+                            </div>
+                            <div class="col-md-5">
+                                <h5 class="mt-4">Colombia: Referente Regional</h5>
+                                <p>Con un 21.7% de emprendimientos liderados por mujeres, Colombia supera el promedio latinoamericano (18.9%) y se posiciona como el 3er país de la región con mayor participación femenina.</p>
+                                <p>El sector cosmético es el preferido por las emprendedoras colombianas, representando el 38% de los nuevos negocios femeninos en 2024.</p>
+                                <div class="source-badge">Fuente: Statista - Países con más mujeres emprendedoras</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="dashboard-card">
+                        <h4>Tipos de Emprendimiento en Colombia</h4>
+                        <canvas id="entrepreneurshipTypesChart"></canvas>
+                        <p class="mt-3">El comercio lidera con el 35% de los emprendimientos, seguido por servicios (28%) y tecnología (22%). Los emprendimientos sociales representan el 15% restante.</p>
+                        <div class="source-badge">Fuente: El Orden Mundial - Paridad en creación de empresas</div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="dashboard-card">
+                        <h4>Tendencia de la Innovación Global</h4>
+                        <canvas id="innovationTrendChart"></canvas>
+                        <p class="mt-3">La innovación ha crecido un <strong>42% en los últimos 10 años</strong>, con una aceleración notable desde 2020 impulsada por la transformación digital.</p>
+                        <div class="source-badge">Fuente: Índice Global de Innovación</div>
+                    </div>
+                </div>
+                
+                <div class="col-md-12 mt-4">
+                    <div class="dashboard-card">
+                        <h4>Emprendimiento vs Innovación en Colombia</h4>
+                        <canvas id="comparisonChart"></canvas>
+                        <p class="mt-3">Mientras el emprendimiento ha crecido de manera constante, la innovación muestra una aceleración más reciente, especialmente en sectores tecnológicos y creativos.</p>
+                        <div class="source-badge">Fuente: Redalyc - Estudios sobre emprendimiento</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emprendimientos destacados -->
+    <section id="emprendimientos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Emprendimientos Colombianos</h2>
+            <p class="text-center mb-5">Conoce algunos emprendimientos colombianos que transformaron ideas en impacto, destacándose por su innovación, sostenibilidad y pasión local.</p>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <div id="emprendimientosCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Montoc -->
+                            <div class="carousel-item active">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="card cosmetic-bg">
+                                            <img src="https://www.collarela.com/cdn/shop/files/Polvo_traslucido_peque_o_montoc.jpg?v=1738617065" class="card-img-top" alt="Montoc Cosmetic">
+                                            <div class="card-body">
+                                                <h5 class="card-title">MONTOC COSMETIC</h5>
+                                                <p class="card-text"><strong>Fundación:</strong> 2018<br>Pioneros en maquillaje profesional con ingredientes amazónicos. Sus productos destacan por alta pigmentación y duración.</p>
+                                                <p><strong>Innovación:</strong> Primera marca en utilizar aceite de copoazú en bases líquidas</p>
+                                                <div class="btn-double">
+                                                    <a href="https://montoccosmetictools.com" target="_blank" class="btn btn-outline-primary w-100">Visitar Sitio</a>
+                                                    <a href="https://www.instagram.com/montoccosmetictools" target="_blank" class="btn btn-outline-instagram w-100"><i class="fab fa-instagram"></i> Instagram</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Girly -->
+                            <div class="carousel-item">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="card cosmetic-bg">
+                                            <img src="https://blogs.eltiempo.com/digital-jumper/wp-content/uploads/sites/483/2017/07/FOTO-WEB-RAPPI-810x410.png" class="card-img-top" alt="Girly Cosmetic">
+                                            <div class="card-body">
+                                                <h5 class="card-title">RAPPI</h5>
+                                                <p class="card-text"><strong>Fundación:</strong> 2015<br>Identificó la necesidad de conveniencia en las grandes ciudades y escaló rápidamente. </p>
+                                                <p><strong>Logros:</strong> Opera en 9 países y emplea más de 50.000 personas</p>
+                                                <div class="btn-double">
+                                                    <a href="https://www.rappi.com.co/" target="_blank" class="btn btn-outline-primary w-100">Visitar Sitio</a>
+                                                    <a href="https://www.instagram.com/rappicolombia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-outline-instagram w-100"><i class="fab fa-instagram"></i> Instagram</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Ani-K -->
+                            <div class="carousel-item">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="card cosmetic-bg">
+                                            <img src="https://www.elpais.com.co/resizer/v2/ZSTDVJEKOFFYTONHDZRPPY2LSQ.jpg?auth=629266354495c69c3fc27a70495f9b5cb9db60505ae35617ceae020655ac8c4f&smart=true&quality=75&width=1280&height=720" class="card-img-top" alt="Ani-K Cosmetic">
+                                            <div class="card-body">
+                                                <h5 class="card-title">GRUPO ÉXITO</h5>
+                                                <p class="card-text"><strong>Fundación:</strong> 1949<br>Opera supermercados, hipermercados y tiendas por departamentos bajo marcas como Éxito, Carulla, Surtimax y Super Inter. </p>
+                                                <p><strong>Innovación:</strong> Creación de "Éxito Wow" este concepto moderniza la experiencia de compra al integrar tecnología. </p>
+                                                <div class="btn-double">
+                                                    <a href="https://www.exito.com/" target="_blank" class="btn btn-outline-primary w-100">Visitar Sitio</a>
+                                                    <a href="https://www.instagram.com/exito?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-outline-instagram w-100"><i class="fab fa-instagram"></i> Instagram</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="carousel-control-prev" type="button" data-bs-target="#emprendimientosCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#emprendimientosCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-md-12 text-center">
+                    <a href="#" class="btn btn-primary px-4">Ver todos los emprendimientos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test de capacidad emprendedora -->
+    <section id="test" class="py-5">
+        <div class="container">
+            <h2 class="section-title">¿Cuál es tu capacidad emprendedora?</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="test-container">
+                        <div id="test-step-1">
+                            <h3 class="text-center mb-4">Test de Emprendimiento</h3>
+                            <p class="text-center mb-4">Responde estas preguntas para conocer tu perfil emprendedor</p>
+                            
+                            <div class="mb-4">
+                                <h5>1. ¿Con qué frecuencia te arriesgas a probar cosas nuevas?</h5>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q1" id="q1a">
+                                    <label class="form-check-label" for="q1a">Casi nunca</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q1" id="q1b">
+                                    <label class="form-check-label" for="q1b">Ocasionalmente</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q1" id="q1c">
+                                    <label class="form-check-label" for="q1c">Frecuentemente</label>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h5>2. ¿Cómo manejas los fracasos?</h5>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q2" id="q2a">
+                                    <label class="form-check-label" for="q2a">Me desaniman</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q2" id="q2b">
+                                    <label class="form-check-label" for="q2b">Los acepto y sigo adelante</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="q2" id="q2c">
+                                    <label class="form-check-label" for="q2c">Los veo como oportunidades de aprendizaje</label>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button id="calculate-test" class="btn btn-light px-4">Calcular Resultado</button>
+                            </div>
+                        </div>
+                        
+                        <div id="test-result" style="display: none;">
+                            <h3 class="text-center mb-4">Tu Resultado</h3>
+                            <div class="text-center mb-4">
+                                <h2 class="mb-0" id="result-score">82%</h2>
+                                <p id="result-text">¡Tienes un gran potencial emprendedor!</p>
+                            </div>
+                            <div class="progress mb-4">
+                                <div id="result-progress" class="progress-bar" role="progressbar" style="width: 82%"></div>
+                            </div>
+                            <p id="result-description">Tienes una mentalidad emprendedora sólida. Eres innovador, resiliente y no temes a los desafíos. Considera desarrollar un plan de negocios para tu próxima idea.</p>
+                            <div class="text-center">
+                                <button id="retake-test" class="btn btn-light px-4">Realizar Test Nuevamente</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de estimación -->
+    <section id="formulario" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-section">
+                        <h2 class="section-title">Estimación de Emprendimiento</h2>
+                        <p class="text-center mb-4">Completa este formulario para estimar el potencial de tu idea de negocio</p>
+                        
+                        <form id="entrepreneurship-form">
+                            <div class="mb-3">
+                                <label class="form-label">Tipo de emprendimiento</label>
+                                <select class="form-select" id="business-type">
+                                    <option value="producto">Producto físico</option>
+                                    <option value="servicio">Servicio</option>
+                                    <option value="tecnologia">Tecnología</option>
+                                    <option value="social">Social</option>
+                                    <option value="comercio">Comercio</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Inversión inicial estimada (COP)</label>
+                                <input type="range" class="form-range" min="5000000" max="100000000" step="500000" id="investment">
+                                <div class="d-flex justify-content-between">
+                                    <span>$5M</span>
+                                    <span id="investment-value">$50M</span>
+                                    <span>$100M</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Mercado objetivo</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="market" id="local">
+                                    <label class="form-check-label" for="local">Local</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="market" id="regional">
+                                    <label class="form-check-label" for="regional">Regional</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="market" id="national">
+                                    <label class="form-check-label" for="national">Nacional</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="market" id="international">
+                                    <label class="form-check-label" for="international">Internacional</label>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Equipo de trabajo</label>
+                                <input type="number" class="form-control" id="team-size" min="1" max="20" value="3">
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="button" id="calculate-btn" class="btn btn-primary px-4">Calcular Estimación</button>
+                            </div>
+                        </form>
+                        
+                        <div id="estimation-result" class="mt-4" style="display: none;">
+                            <h4>Resultado de Estimación</h4>
+                            <div class="card">
+                                <div class="card-body">
+                                    <p class="mb-1"><strong>Tipo de emprendimiento:</strong> <span id="result-type"></span></p>
+                                    <p class="mb-1"><strong>Potencial de mercado:</strong> <span id="result-market"></span></p>
+                                    <p class="mb-1"><strong>Inversión recomendada:</strong> <span id="result-investment"></span></p>
+                                    <p class="mb-1"><strong>Tamaño de equipo ideal:</strong> <span id="result-team"></span> personas</p>
+                                    <div class="mt-3">
+                                        <h5>Probabilidad de éxito: <span id="success-rate">75%</span></h5>
+                                        <div class="progress">
+                                            <div id="success-bar" class="progress-bar bg-success" role="progressbar" style="width: 75%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos y organizaciones -->
+    <section id="recursos" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Recursos para Emprendedores</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h5 class="card-title">Capacitación</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <a href="https://www.mipymes.gov.co/" target="_blank">Sistema Nacional de Apoyo a las MIPYMES</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.wipo.int/global_innovation_index/es/" target="_blank">Índice Global de Innovación</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.innpulsa.gov.co/" target="_blank">Innpulsa Colombia</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h5 class="card-title">Datos Abiertos</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <a href="https://datosabiertos.bogota.gov.co/" target="_blank">Datos Abiertos Bogotá</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.kaggle.com/datasets" target="_blank">Kaggle - Repositorio de Datos</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.dane.gov.co/" target="_blank">DANE - Estadísticas</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h5 class="card-title">Apoyo</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <a href="https://www.bancoldex.com/" target="_blank">Bancóldex</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.procolombia.co/" target="_blank">ProColombia</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.fiduprevisora.com.co/" target="_blank">Fondo Nacional de Garantías</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h5>Colombia emprende</h5>
+                    <p>Plataforma para impulsar el emprendimiento en Colombia con datos, recursos y conexiones.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Fuentes de Datos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://es.statista.com/" class="text-white">Statista</a></li>
+                        <li><a href="https://elordenmundial.com/" class="text-white">El Orden Mundial</a></li>
+                        <li><a href="https://www.redalyc.org/" class="text-white">Redalyc</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-envelope me-2"></i>info@colombiaemprende.co</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Bogotá, Colombia</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p class="mb-0">Proyecto Red Comunitaria &copy; 2025 - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
